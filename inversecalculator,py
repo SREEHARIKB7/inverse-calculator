@@ -1,0 +1,31 @@
+print(" Welcome to the Inverse Calculator my fellas !!!!")
+print("Where math goes wrong on purpose!\n")
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("\nChoose an operation:")
+print("1. Addition (+)")
+print("2. Subtraction (-)")
+print("3. Multiplication (*)")
+print("4. Division (/)")
+
+choice = input("Enter choice (1/2/3/4): ")
+
+if choice == "1":
+    print(f"Inverse Result (Subtracting): {a - b}")
+
+elif choice == "2":
+    print(f"Inverse Result (Adding): {a + b}")
+
+elif choice == "3":
+    if b != 0:
+        print(f"Inverse Result (Dividing): {a / b}")
+    else:
+        print("😂 Nice try! Cannot divide by zero.")
+
+elif choice == "4":
+    print(f"Inverse Result (Multiplying): {a * b}")
+
+else:
+    print("❌ Invalid choice. Please select 1–4.")
